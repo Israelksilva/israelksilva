@@ -56,10 +56,6 @@ Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento we
 
 `React` `TypeScript` `FastAPI` `Docker` `Gemini API` `JWT`
 
-### FilaZero
-
-Sistema de gerenciamento de filas desenvolvido para melhorar a experiência de atendimento através de QR Codes, emissão de senhas digitais e acompanhamento da posição na fila.
-
 [Explore todos os meus projetos](https://lsraelalcantara.site/)
 
 ## Formação e aprendizado
