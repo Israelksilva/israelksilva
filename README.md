@@ -1,207 +1,95 @@
-<div align="center">
 
-# 👨‍💻 Israel Alcantara
+# Olá, eu sou Israel Alcantara 👋🏽
 
-### Software Engineering Student • Full Stack Development • Technology
-
-Estudante de **Engenharia de Software na UNIFACS**, desenvolvendo aplicações web modernas e explorando novas tecnologias através de projetos práticos.
-
-[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://lsraelalcantara.site/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
-[![Email](https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)](mailto:israel.alcantara@hotmail.com)
-
-</div>
-
----
-
-## 👨‍💻 Sobre mim
-
-Sou estudante de **Engenharia de Software na UNIFACS**, com foco no desenvolvimento de aplicações web e na construção de soluções utilizando tecnologias modernas.
-
-Minha experiência prática envolve desde a criação de **interfaces responsivas e interativas** até integração com **APIs, autenticação, banco de dados e desenvolvimento Back-end**.
-
-Utilizo meus projetos como laboratório para estudar arquitetura, boas práticas, experiência do usuário, integração entre sistemas e resolução de problemas reais.
-
-Além do desenvolvimento de software, possuo conhecimentos em **suporte de TI, hardware, manutenção de computadores e análise de dados**.
-
-Atualmente busco oportunidades que me permitam ampliar minha experiência profissional em **Desenvolvimento de Software e Tecnologia da Informação**.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Linguagens
+### Desenvolvedor Full Stack · Estudante de Engenharia de Software
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,python,fastapi,postgres,supabase,docker,aws" />
 </p>
 
-**HTML5 • CSS3 • JavaScript • TypeScript • Python**
+## Sobre mim
 
-### ⚛️ Front-end
+Sou desenvolvedor Full Stack e estudante de Engenharia de Software na UNIFACS, em Salvador – BA, apaixonado por tecnologia, desenvolvimento de software e construção de produtos digitais.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
-</p>
+Trabalho principalmente com **TypeScript, React, Next.js e Node.js**, desenvolvendo aplicações que integram interfaces modernas, APIs, bancos de dados e sistemas de autenticação.
 
-**React • Next.js • Tailwind CSS • Vite**
+Gosto de compreender os problemas antes de escrever código, explorar diferentes arquiteturas e transformar ideias em soluções simples, funcionais e bem construídas.
 
-### ⚙️ Back-end & Banco de Dados
+Também tenho interesse em computação em nuvem, inteligência artificial, segurança de software e desenvolvimento de produtos SaaS que solucionem problemas reais.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,supabase" />
-</p>
+Possuo experiência como desenvolvedor Front-end voluntário na **Horizon Metrics** e participação no **Hackathon CARF**, contribuindo para o desenvolvimento de uma solução que integra tecnologias web e inteligência artificial.
 
-**FastAPI • Supabase • REST APIs • Autenticação**
+Atualmente, desenvolvo projetos independentes, aprimoro meus conhecimentos em AWS e busco minha primeira oportunidade de estágio em Desenvolvimento de Software.
 
-### 🧰 Ferramentas & Desenvolvimento
+Acredito que grandes soluções são construídas através do aprendizado contínuo, da atenção aos detalhes e do domínio dos fundamentos.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
-</p>
+## Áreas de interesse
 
-**Git • GitHub • VS Code • Figma • NPM**
+- Desenvolvimento Full Stack
+- Arquitetura de Software
+- Engenharia de Produto
+- Computação em Nuvem e AWS
+- Inteligência Artificial
+- Segurança de Software
+- Experiência do Usuário e UI/UX
+- Desenvolvimento de Produtos SaaS
 
----
+## Projetos em destaque
 
-## 🚀 Projetos em destaque
+### Andamo
 
-### 🤖 GIPC.AI
+Plataforma SaaS Full Stack para gerenciamento de tarefas e projetos, desenvolvida com foco em produtividade, organização, colaboração e comunicação em tempo real.
 
-Aplicação desenvolvida durante o **Hackathon CARF**, integrando desenvolvimento Web e Inteligência Artificial.
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Neon` `WebSocket`
 
-`React` `TypeScript` `Vite` `FastAPI` `Gemini API` `JWT`
+[Visualizar projeto](https://israelksilva.github.io/TaskFlow/) · [Código-fonte](https://github.com/Israelksilva/TaskFlow)
 
-* Integração Front-end e Back-end
-* Utilização de Inteligência Artificial
-* Autenticação com JWT
-* Desenvolvimento de API
-* Projeto desenvolvido em ambiente de Hackathon
+### Traço
 
----
+Sistema Full Stack de agendamento online desenvolvido para simplificar o gerenciamento de horários, clientes, profissionais e serviços de barbearias.
 
-### 📚 LearnHub
+Uma solução voltada à digitalização de negócios, automação de processos e experiência do usuário.
 
-Plataforma de cursos criada para explorar construção de interfaces e gerenciamento de conteúdos.
+### GIPC.AI
 
-`JavaScript` `HTML` `CSS`
+Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento web, inteligência artificial e comunicação segura entre sistemas.
 
-* Login e cadastro
-* Catálogo com múltiplos cursos
-* Sistema de filtros
-* Wishlist
-* Ordenação
-* Filtro por faixa de preço
-* Interface responsiva
+`React` `TypeScript` `FastAPI` `Docker` `Gemini API` `JWT`
 
----
+### FilaZero
 
-### 📋 TaskFlow
+Sistema de gerenciamento de filas desenvolvido para melhorar a experiência de atendimento através de QR Codes, emissão de senhas digitais e acompanhamento da posição na fila.
 
-Aplicação de gerenciamento de tarefas baseada no modelo **Kanban**.
+[Explore todos os meus projetos](https://lsraelalcantara.site/)
 
-`React` `Supabase` `JavaScript`
+## Formação e aprendizado
 
-* Autenticação de usuários
-* Supabase Auth
-* Fluxo PKCE
-* Gerenciamento de tarefas
-* Persistência de dados
-* Interface responsiva
+- Engenharia de Software — UNIFACS
+- AWS Technical Essentials — AWS Training & Certification
+- Introdução à Ciência de Dados — IFMS
+- Clean Code com Python
+- Introdução ao Angular
 
----
+Atualmente, aprofundo meus conhecimentos em fundamentos de AWS Cloud Practitioner, arquitetura de software, segurança de aplicações e desenvolvimento de soluções Full Stack.
 
-### ⚽ Football Stats
-
-Aplicação para organização e visualização de informações sobre jogadores de futebol.
-
-`JavaScript` `HTML` `CSS`
-
-* Catálogo de jogadores
-* Filtro por clube
-* Filtro por posição
-* Filtro por nacionalidade
-* Manipulação dinâmica de dados
-
----
-
-### 🌌 Núcleo Quântico 3D
-
-Experimento de **Creative Coding** inspirado na representação visual de um buraco negro e seu disco de acreção.
-
-`Three.js` `GLSL` `GSAP` `JavaScript`
-
-* Renderização 3D
-* Shaders personalizados
-* Animações
-* Simulação visual de disco de acreção
-* Experimentos com WebGL
-
----
-
-### 🌳 Árvore Fractal 3D
-
-Projeto de programação generativa utilizando conceitos matemáticos para geração de estruturas tridimensionais.
-
-`Three.js` `GLSL` `JavaScript`
-
-* L-Systems
-* Fractais
-* Geração procedural
-* Shaders
-* Renderização 3D
-
----
-
-## 🧠 Conhecimentos
-
-```text
-Desenvolvimento Front-end
-Desenvolvimento Back-end
-APIs REST
-Banco de Dados
-Autenticação
-Git & GitHub
-UI/UX
-Responsividade
-Mobile First
-Programação Orientada a Objetos
-Engenharia de Software
-Hardware e Suporte de TI
-```
-
----
-
-## 📚 Atualmente aprimorando
-
-* ⚛️ React e arquitetura de aplicações
-* 🔷 TypeScript
-* ▲ Next.js
-* 🐍 Python
-* ⚙️ Desenvolvimento Back-end
-* 🔌 Desenvolvimento e integração de APIs
-* 🗄️ Banco de dados e Supabase
-* 🏗️ Arquitetura e Engenharia de Software
-
----
-
-## 🌐 Contato
+## Estatísticas do GitHub
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Meu_Portfólio-000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://lsraelalcantara.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Israelksilva)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)](mailto:israel.alcantara@hotmail.com)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Israelksilva&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Israelksilva&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Israelksilva&theme=github-dark&hide_border=true" />
 
 </div>
+
+## Conecte-se comigo
+
+[![Portfolio](https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white)](https://lsraelalcantara.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:israel.alcantara@hotmail.com)
 
 ---
 
-<div align="center">
-
-### 💡 Construindo, aprendendo e evoluindo um commit de cada vez.
-
-⭐ Explore meus repositórios e conheça alguns dos projetos que estou desenvolvendo.
-
-</div>
+*Construindo, aprendendo e evoluindo um commit de cada vez.*
