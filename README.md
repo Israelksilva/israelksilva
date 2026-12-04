@@ -1,98 +1,207 @@
-👨‍💻 Israel Alcantara
+<div align="center">
 
-Desenvolvedor Full Stack • React • Next.js • TypeScript • Supabase
+# 👨‍💻 Israel Alcantara
 
-Estudante de Engenharia de Software na UNIFACS (Salvador – BA), construindo aplicações web completas, do front-end ao back-end, através de projetos práticos. Buscando meu primeiro estágio em tecnologia.
+### Software Engineering Student • Full Stack Development • Technology
 
-👨‍💻 Sobre mim
+Estudante de **Engenharia de Software na UNIFACS**, desenvolvendo aplicações web modernas e explorando novas tecnologias através de projetos práticos.
 
-Sou desenvolvedor full stack e estudante de Engenharia de Software na UNIFACS. No front-end trabalho com React, Next.js e TypeScript; no back-end já usei Supabase (autenticação e RLS) e FastAPI, Docker e JWT.
+[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://lsraelalcantara.site/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
+[![Email](https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)](mailto:israel.alcantara@hotmail.com)
 
-Também atuo como desenvolvedor front-end voluntário na Horizon e priorizo código limpo, organizado e interfaces responsivas.
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou estudante de **Engenharia de Software na UNIFACS**, com foco no desenvolvimento de aplicações web e na construção de soluções utilizando tecnologias modernas.
+
+Minha experiência prática envolve desde a criação de **interfaces responsivas e interativas** até integração com **APIs, autenticação, banco de dados e desenvolvimento Back-end**.
 
 Utilizo meus projetos como laboratório para estudar arquitetura, boas práticas, experiência do usuário, integração entre sistemas e resolução de problemas reais.
 
-Além do desenvolvimento de software, tenho conhecimentos em suporte de TI, hardware, manutenção de computadores e análise de dados.
+Além do desenvolvimento de software, possuo conhecimentos em **suporte de TI, hardware, manutenção de computadores e análise de dados**.
 
-📩 Disponível para estágio como Desenvolvedor Full Stack.
+Atualmente busco oportunidades que me permitam ampliar minha experiência profissional em **Desenvolvimento de Software e Tecnologia da Informação**.
 
-🛠️ Tech Stack
+---
 
-💻 Linguagens
+## 🛠️ Tech Stack
 
-HTML5 • CSS3 • JavaScript • TypeScript • Python
+### 💻 Linguagens
 
-⚛️ Front-end
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python" />
+</p>
 
-React • Next.js • Tailwind CSS • Vite
+**HTML5 • CSS3 • JavaScript • TypeScript • Python**
 
-⚙️ Back-end & Banco de Dados
+### ⚛️ Front-end
 
-FastAPI • Supabase • Docker • REST APIs • Autenticação (JWT)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
+</p>
 
-🧰 Ferramentas & Desenvolvimento
+**React • Next.js • Tailwind CSS • Vite**
 
-Git • GitHub • VS Code • Figma • NPM
+### ⚙️ Back-end & Banco de Dados
 
-🚀 Projetos em destaque
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,supabase" />
+</p>
 
-📋 Andamo
+**FastAPI • Supabase • REST APIs • Autenticação**
 
-Gerenciador de tarefas e projetos baseado no modelo Kanban, com drag and drop. (antigo TaskFlow)
+### 🧰 Ferramentas & Desenvolvimento
 
-React TypeScript Supabase
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
+</p>
 
-• Autenticação de usuários com Supabase Auth (fluxo PKCE)
-• Segurança com RLS
-• Gerenciamento de tarefas com drag and drop
-• Persistência de dados
-• Interface responsiva
+**Git • GitHub • VS Code • Figma • NPM**
 
-🔗 Demo • Código
+---
 
-🤖 GIPC.AI
+## 🚀 Projetos em destaque
 
-Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento Web e Inteligência Artificial.
+### 🤖 GIPC.AI
 
-React TypeScript Vite FastAPI Docker Gemini API JWT
+Aplicação desenvolvida durante o **Hackathon CARF**, integrando desenvolvimento Web e Inteligência Artificial.
 
-• Integração Front-end e Back-end
-• Utilização de Inteligência Artificial
-• Autenticação com JWT
-• Desenvolvimento de API
-• Projeto desenvolvido em ambiente de Hackathon
+`React` `TypeScript` `Vite` `FastAPI` `Gemini API` `JWT`
 
-📚 LearnHub
+* Integração Front-end e Back-end
+* Utilização de Inteligência Artificial
+* Autenticação com JWT
+* Desenvolvimento de API
+* Projeto desenvolvido em ambiente de Hackathon
+
+---
+
+### 📚 LearnHub
 
 Plataforma de cursos criada para explorar construção de interfaces e gerenciamento de conteúdos.
 
-JavaScript HTML CSS
+`JavaScript` `HTML` `CSS`
 
-• Login e cadastro
-• Catálogo com múltiplos cursos
-• Sistema de filtros, ordenação e faixa de preço
-• Wishlist
-• Interface responsiva
+* Login e cadastro
+* Catálogo com múltiplos cursos
+* Sistema de filtros
+* Wishlist
+* Ordenação
+* Filtro por faixa de preço
+* Interface responsiva
 
-🧩 Mais projetos
+---
 
-Barbearia (sistema de agendamento full stack) • Evolui • Calculadora Científica • Clima Agora • Jogo da Memória • Snake Game Neon
+### 📋 TaskFlow
 
-👉 Veja todos no portfólio.
+Aplicação de gerenciamento de tarefas baseada no modelo **Kanban**.
 
-🎓 Certificações
+`React` `Supabase` `JavaScript`
 
-• ☁️ AWS Technical Essentials (AWS Training & Certification) — dez/2026
+* Autenticação de usuários
+* Supabase Auth
+* Fluxo PKCE
+* Gerenciamento de tarefas
+* Persistência de dados
+* Interface responsiva
 
-📚 Atualmente aprimorando
+---
 
-• ☁️ Fundamentos de nuvem (AWS Cloud Practitioner)
-• ⚛️ React e arquitetura de aplicações
-• ▲ Next.js e 🔷 TypeScript
-• 🐍 Python e ⚙️ Desenvolvimento Back-end
-• 🔌 Desenvolvimento e integração de APIs
-• 🗄️ Banco de dados e Supabase
+### ⚽ Football Stats
 
-🌐 Contato
+Aplicação para organização e visualização de informações sobre jogadores de futebol.
 
-💡 Construindo, aprendendo e evoluindo um commit de cada vez.
+`JavaScript` `HTML` `CSS`
+
+* Catálogo de jogadores
+* Filtro por clube
+* Filtro por posição
+* Filtro por nacionalidade
+* Manipulação dinâmica de dados
+
+---
+
+### 🌌 Núcleo Quântico 3D
+
+Experimento de **Creative Coding** inspirado na representação visual de um buraco negro e seu disco de acreção.
+
+`Three.js` `GLSL` `GSAP` `JavaScript`
+
+* Renderização 3D
+* Shaders personalizados
+* Animações
+* Simulação visual de disco de acreção
+* Experimentos com WebGL
+
+---
+
+### 🌳 Árvore Fractal 3D
+
+Projeto de programação generativa utilizando conceitos matemáticos para geração de estruturas tridimensionais.
+
+`Three.js` `GLSL` `JavaScript`
+
+* L-Systems
+* Fractais
+* Geração procedural
+* Shaders
+* Renderização 3D
+
+---
+
+## 🧠 Conhecimentos
+
+```text
+Desenvolvimento Front-end
+Desenvolvimento Back-end
+APIs REST
+Banco de Dados
+Autenticação
+Git & GitHub
+UI/UX
+Responsividade
+Mobile First
+Programação Orientada a Objetos
+Engenharia de Software
+Hardware e Suporte de TI
+```
+
+---
+
+## 📚 Atualmente aprimorando
+
+* ⚛️ React e arquitetura de aplicações
+* 🔷 TypeScript
+* ▲ Next.js
+* 🐍 Python
+* ⚙️ Desenvolvimento Back-end
+* 🔌 Desenvolvimento e integração de APIs
+* 🗄️ Banco de dados e Supabase
+* 🏗️ Arquitetura e Engenharia de Software
+
+---
+
+## 🌐 Contato
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Meu_Portfólio-000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://lsraelalcantara.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Israelksilva)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)](mailto:israel.alcantara@hotmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Construindo, aprendendo e evoluindo um commit de cada vez.
+
+⭐ Explore meus repositórios e conheça alguns dos projetos que estou desenvolvendo.
+
+</div>
