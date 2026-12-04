@@ -1,13 +1,17 @@
 
+<div align="center">
+
 # Olá, eu sou Israel Alcantara 👋🏽
 
 ### Desenvolvedor Full Stack · Estudante de Engenharia de Software
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,python,fastapi,postgres,supabase,docker,aws" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,python,fastapi,postgres,supabase,docker,aws&perline=6" />
 
-## Sobre mim
+</div>
+
+---
+
+<h2 align="center">Sobre mim</h2>
 
 Sou desenvolvedor Full Stack e estudante de Engenharia de Software na UNIFACS, em Salvador – BA, apaixonado por tecnologia, desenvolvimento de software e construção de produtos digitais.
 
@@ -23,42 +27,60 @@ Atualmente, desenvolvo projetos independentes, aprimoro meus conhecimentos em AW
 
 Acredito que grandes soluções são construídas através do aprendizado contínuo, da atenção aos detalhes e do domínio dos fundamentos.
 
-## Áreas de interesse
+---
 
-- Desenvolvimento Full Stack
-- Arquitetura de Software
-- Engenharia de Produto
-- Computação em Nuvem e AWS
-- Inteligência Artificial
-- Segurança de Software
-- Experiência do Usuário e UI/UX
-- Desenvolvimento de Produtos SaaS
+<h2 align="center">Áreas de interesse</h2>
 
-## Projetos em destaque
+<div align="center">
 
-### Andamo
+Desenvolvimento Full Stack<br>
+Arquitetura de Software<br>
+Engenharia de Produto<br>
+Computação em Nuvem e AWS<br>
+Inteligência Artificial<br>
+Segurança de Software<br>
+Experiência do Usuário e UI/UX<br>
+Desenvolvimento de Produtos SaaS
+
+</div>
+
+---
+
+<h2 align="center">Projetos em destaque</h2>
+
+<h3 align="center">Andamo</h3>
 
 Plataforma SaaS Full Stack para gerenciamento de tarefas e projetos, desenvolvida com foco em produtividade, organização, colaboração e comunicação em tempo real.
+
+<div align="center">
 
 `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Neon` `WebSocket`
 
 [Visualizar projeto](https://israelksilva.github.io/TaskFlow/) · [Código-fonte](https://github.com/Israelksilva/TaskFlow)
 
-### Traço
+</div>
+
+<h3 align="center">Traço</h3>
 
 Sistema Full Stack de agendamento online desenvolvido para simplificar o gerenciamento de horários, clientes, profissionais e serviços de barbearias.
 
 Uma solução voltada à digitalização de negócios, automação de processos e experiência do usuário.
 
-### GIPC.AI
+<h3 align="center">GIPC.AI</h3>
 
 Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento web, inteligência artificial e comunicação segura entre sistemas.
+
+<div align="center">
 
 `React` `TypeScript` `FastAPI` `Docker` `Gemini API` `JWT`
 
 [Explore todos os meus projetos](https://lsraelalcantara.site/)
 
-## Formação e aprendizado
+</div>
+
+---
+
+<h2 align="center">Formação e aprendizado</h2>
 
 - Engenharia de Software — UNIFACS
 - AWS Technical Essentials — AWS Training & Certification
@@ -68,24 +90,46 @@ Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento we
 
 Atualmente, aprofundo meus conhecimentos em fundamentos de AWS Cloud Practitioner, arquitetura de software, segurança de aplicações e desenvolvimento de soluções Full Stack.
 
-## Estatísticas do GitHub
+---
+
+<h2 align="center">Estatísticas do GitHub</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Israelksilva&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Israelksilva&theme=github_dark" alt="Histórico de contribuições" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Israelksilva&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Israelksilva&theme=github_dark" alt="Estatísticas do GitHub" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Israelksilva&theme=github-dark&hide_border=true" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Israelksilva&theme=github_dark" alt="Linguagens mais utilizadas" />
+
+<img width="100%" src="https://streak-stats.demolab.com?user=Israelksilva&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 
-## Conecte-se comigo
+---
 
-[![Portfolio](https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white)](https://lsraelalcantara.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israel-alcantara-b899b2326/)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:israel.alcantara@hotmail.com)
+<h2 align="center">Conecte-se comigo</h2>
+
+<div align="center">
+
+<a href="https://lsraelalcantara.site/">
+  <img src="https://img.shields.io/badge/PORTFÓLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/israel-alcantara-b899b2326/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:israel.alcantara@hotmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
+<div align="center">
+
 *Construindo, aprendendo e evoluindo um commit de cada vez.*
+
+</div>
