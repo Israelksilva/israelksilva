@@ -56,25 +56,78 @@ Plataforma SaaS Full Stack para gerenciamento de tarefas e projetos, desenvolvid
 
 `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Neon` `WebSocket`
 
-[Visualizar projeto](https://israelksilva.github.io/TaskFlow/) · [Código-fonte](https://github.com/Israelksilva/TaskFlow)
+[![Demo](https://img.shields.io/badge/Visualizar_projeto-000000?style=flat-square&logo=vercel&logoColor=white)](https://israelksilva.github.io/TaskFlow/)
+[![GitHub](https://img.shields.io/badge/Código_fonte-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Israelksilva/TaskFlow)
 
 </div>
+
+---
 
 <h3 align="center">Traço</h3>
 
 Sistema Full Stack de agendamento online desenvolvido para simplificar o gerenciamento de horários, clientes, profissionais e serviços de barbearias.
 
-Uma solução voltada à digitalização de negócios, automação de processos e experiência do usuário.
+Uma solução voltada à digitalização de negócios, automação de processos, gerenciamento de atendimentos e experiência do usuário.
+
+<div align="center">
+
+`JavaScript` `Node.js` `Docker` `Turso` `libSQL`
+
+[![GitHub](https://img.shields.io/badge/Código_fonte-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Israelksilva/projeto-barbearia)
+
+</div>
+
+---
 
 <h3 align="center">GIPC.AI</h3>
 
 Aplicação desenvolvida durante o Hackathon CARF, integrando desenvolvimento web, inteligência artificial e comunicação segura entre sistemas.
 
+O projeto explora integração de APIs, autenticação, desenvolvimento colaborativo e aplicação de inteligência artificial na resolução de problemas reais.
+
 <div align="center">
 
-`React` `TypeScript` `FastAPI` `Docker` `Gemini API` `JWT`
+`React` `TypeScript` `Vite` `FastAPI` `Docker` `Gemini API` `JWT`
 
-[Explore todos os meus projetos](https://lsraelalcantara.site/)
+</div>
+
+---
+
+<h3 align="center">Clima Agora</h3>
+
+Aplicação de previsão meteorológica desenvolvida para consultar informações climáticas, utilizando geolocalização, integração com APIs externas, previsão para sete dias e avisos meteorológicos.
+
+O projeto explora consumo de APIs, manipulação de dados e desenvolvimento de interfaces responsivas.
+
+<div align="center">
+
+`HTML` `CSS` `JavaScript` `Node.js` `Open-Meteo` `REST API`
+
+[![GitHub](https://img.shields.io/badge/Código_fonte-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Israelksilva/clima)
+
+</div>
+
+---
+
+<h3 align="center">Corta Frutas</h3>
+
+Jogo interativo inspirado no Fruit Ninja, desenvolvido com Python e Pygame.
+
+O projeto explora lógica de programação, desenvolvimento de jogos, manipulação de eventos, animações, efeitos sonoros e geração procedural de elementos gráficos.
+
+<div align="center">
+
+`Python` `Pygame` `Game Development`
+
+[![GitHub](https://img.shields.io/badge/Código_fonte-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Israelksilva/corta-frutas)
+
+</div>
+
+---
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_TODOS_OS_MEUS_PROJETOS-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://lsraelalcantara.site/)
 
 </div>
 
@@ -121,7 +174,7 @@ Atualmente, aprofundo meus conhecimentos em fundamentos de AWS Cloud Practitione
 </a>
 
 <a href="mailto:israel.alcantara@hotmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
 </a>
 
 </div>
